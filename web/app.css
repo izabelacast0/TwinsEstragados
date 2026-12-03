@@ -1024,3 +1024,48 @@ header .brand img {
 #account-panel > h3 {
   margin-top: 45px;
 }
+.team {
+  padding: 64px 24px;
+  text-align: center;
+}
+.team h2 {
+  margin: 0 0 32px;
+}
+.team-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+}
+.team-list li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.avatar {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #394829;
+  display: grid;
+  place-items: center;
+}
+.avatar::before {
+  content: attr(data-initials);
+  color: #fff;
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+.avatar img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
